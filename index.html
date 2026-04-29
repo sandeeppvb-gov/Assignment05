@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">TravelNow</h1>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Destinations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Explore the World</h2>
+        <p>Your adventure starts here</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Why Choose Us</h2>
+    <div class="feature-container">
+        <div class="feature">
+            <h3>Easy Booking</h3>
+            <p>Book trips with just a few clicks.</p>
+        </div>
+        <div class="feature">
+            <h3>Best Prices</h3>
+            <p>Affordable packages for everyone.</p>
+        </div>
+        <div class="feature">
+            <h3>24/7 Support</h3>
+            <p>We are here anytime you need help.</p>
+        </div>
+    </div>
+</section>
+
+<section class="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="destination-container">
+        <div class="card">
+            <img src="parisimg.jpeg" alt="">
+            <h3>Paris</h3>
+            <p>The city of lights and love.</p>
+        </div>
+        <div class="card">
+            <img src="baliimg.jpeg" alt="baliimg">
+            <h3>Bali</h3>
+            <p>Relax in tropical paradise.</p>
+        </div>
+        <div class="card">
+            <img src="Newyork.jpeg" alt="">
+            <h3>New York</h3>
+            <p>The city that never sleeps.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 TravelNow | All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
